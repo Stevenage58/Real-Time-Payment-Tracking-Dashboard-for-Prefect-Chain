@@ -216,7 +216,6 @@
         (ok true)
     )
 )
-
 ;; Process payment (simulate payment processing)
 (define-public (process-payment (payment-id uint))
     (let ((payment-data (unwrap! (map-get? payments { payment-id: payment-id }) ERR_PAYMENT_NOT_FOUND)))
