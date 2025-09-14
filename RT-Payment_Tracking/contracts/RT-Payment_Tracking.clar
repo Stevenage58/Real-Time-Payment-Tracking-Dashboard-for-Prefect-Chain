@@ -318,7 +318,6 @@
         })
     )
 )
-
 ;; Payment lookup by reference ID
 (define-read-only (find-payment-by-reference (reference-id (string-ascii 50)))
     (ok {
