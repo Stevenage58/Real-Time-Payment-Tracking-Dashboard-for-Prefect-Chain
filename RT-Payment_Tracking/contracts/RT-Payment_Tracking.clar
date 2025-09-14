@@ -141,7 +141,6 @@
 )
 
 ;; Public Functions
-
 ;; Create a new payment
 (define-public (create-payment 
     (recipient principal) 
