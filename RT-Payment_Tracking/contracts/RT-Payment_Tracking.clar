@@ -266,7 +266,6 @@
         last-payment-id: (var-get payment-counter)
     })
 )
-
 ;; Get recent payment events
 (define-read-only (get-payment-events (payment-id uint))
     (let ((events (list)))
