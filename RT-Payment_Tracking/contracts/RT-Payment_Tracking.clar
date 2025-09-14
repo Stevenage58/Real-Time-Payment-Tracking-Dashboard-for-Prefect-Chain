@@ -193,7 +193,6 @@
         )
     )
 )
-
 ;; Update payment status
 (define-public (update-payment-status (payment-id uint) (new-status uint) (details (string-ascii 100)))
     (let ((payment-data (unwrap! (map-get? payments { payment-id: payment-id }) ERR_PAYMENT_NOT_FOUND)))
