@@ -98,7 +98,6 @@
         (ok event-id)
     )
 )
-
 ;; Update user analytics
 (define-private (update-user-analytics (user principal) (amount uint) (is-sender bool))
     (let ((current-analytics (default-to 
