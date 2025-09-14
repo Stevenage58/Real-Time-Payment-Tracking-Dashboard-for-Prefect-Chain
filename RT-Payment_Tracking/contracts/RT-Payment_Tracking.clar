@@ -121,7 +121,6 @@
         )
     )
 )
-
 ;; Add payment to user's payment list
 (define-private (add-payment-to-user (user principal) (payment-id uint))
     (let ((current-payments (default-to 
