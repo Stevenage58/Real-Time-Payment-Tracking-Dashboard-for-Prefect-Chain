@@ -44,7 +44,6 @@
     { user: principal }
     { payment-ids: (list 100 uint) }
 )
-
 ;; Payment analytics per user
 (define-map user-analytics
     { user: principal }
