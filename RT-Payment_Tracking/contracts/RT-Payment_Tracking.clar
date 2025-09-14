@@ -301,7 +301,6 @@
         )
     })
 )
-
 ;; Get real-time payment stats for dashboard
 (define-read-only (get-realtime-stats)
     (let (
